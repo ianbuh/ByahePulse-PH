@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "ByahePulse PH",
+    "slug": "byahepulse",
+    "owner": "ashennds-team",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ph.byahepulse.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ByahePulse PH uses your location to route from your exact spot, find your nearest terminal hub, and power the offline Para! drop-off wake-up alarm."
+      }
+    },
+    "android": {
+      "package": "ph.byahepulse.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#161A1D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "ByahePulse PH",
+      "shortName": "ByahePulse",
+      "themeColor": "#FFFFFF",
+      "backgroundColor": "#FFFFFF",
+      "favicon": "./assets/favicon.png"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3c216327-afac-4646-95fc-38b5bf17ba1b"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3c216327-afac-4646-95fc-38b5bf17ba1b"
+      }
+    }
+  }
+}
